@@ -62,6 +62,90 @@ export const discovered = [
     "name": "Kalabhavan Mani Radio",
     "stream": "https://stream.zeno.fm/s6hhy943w0hvv",
     "location": "Online"
+  },
+  {
+    "id": "rb-4e91cf855a28",
+    "name": "kjyesudas",
+    "stream": "https://stream.zeno.fm/9x1sw687nf9uv",
+    "logo": "./logos/generated/rb-4e91cf855a28.png",
+    "location": "Online"
+  },
+  {
+    "id": "rb-4d6a5ad091ee",
+    "name": "lmrradio",
+    "stream": "https://ais-edge51-live365-dal02.cdnstream.com/a50671",
+    "logo": "./logos/generated/rb-4d6a5ad091ee.png",
+    "location": "Online"
+  },
+  {
+    "id": "rb-82e7ab5efcc7",
+    "name": "luminous-radio",
+    "stream": "https://patmos.cdnstream.com/proxy/luminous/?mp=/stream",
+    "logo": "./logos/generated/rb-82e7ab5efcc7.png",
+    "location": "Online"
+  },
+  {
+    "id": "rb-6fa021ed9f5b",
+    "name": "mala90",
+    "stream": "https://stream.zeno.fm/gm3g9amzm0hvv",
+    "logo": "./logos/generated/rb-6fa021ed9f5b.png",
+    "url": "https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2FRxXUk1w0B6G7em1QYiuGMhAna1R8I-gNM2sl8xfdp5s%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUNJczl6WXBBb01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSURJMWM2VG9Rb01vZ0VFZW1WdWJ3L2ltYWdlLz91cGRhdGVkPTE2NjExMjUzODQwMDA.webp&w=1920&q=100",
+    "location": "Online"
+  },
+  {
+    "id": "rb-777fe5857b88",
+    "name": "malayalambhakthiradio",
+    "stream": "https://stream.zeno.fm/08e1vkshcc9uv",
+    "logo": "./logos/generated/rb-777fe5857b88.png",
+    "location": "Online"
+  },
+  {
+    "id": "rb-a75aeb9214c0",
+    "name": "malever",
+    "stream": "https://stream-158.zeno.fm/5u6gkp9sp0hvv",
+    "logo": "./logos/generated/rb-a75aeb9214c0.png",
+    "url": "https://zeno.fm/radio/malever/",
+    "location": "Online"
+  },
+  {
+    "id": "rb-9163d4cca9c5",
+    "name": "malysadan",
+    "stream": "https://stream-153.zeno.fm/8g9nvr1rkrhvv?zs=96ocfKngQau54X0QIaJgkA",
+    "logo": "./logos/generated/rb-9163d4cca9c5.png",
+    "url": "https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2FdINqs5eR8Epm-G7rbOFKmqv-bOY5L1NCkC_TUWRZ8Y0%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUNJczl6WXBBb01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSUNJaTY3NHhna01vZ0VFZW1WdWJ3L2ltYWdlLz91cGRhdGVkPTE2NjE5ODgyNTEwMDA.webp&w=1920&q=100",
+    "location": "Online"
+  },
+  {
+    "id": "rb-f9458c144db2",
+    "name": "Radio Suno 87.6 FM ( Added By Hari Krishnan )",
+    "stream": "https://osrnstream.olivesuno.com/suno876.mp3",
+    "logo": "./logos/generated/rb-f9458c144db2.png",
+    "url": "https://suno.bh/",
+    "location": "Online"
+  },
+  {
+    "id": "rb-447391a1ed82",
+    "name": "radiomattoli",
+    "stream": "https://cast1.my-control-panel.com/proxy/radiomattoli/stream",
+    "logo": "./logos/generated/rb-447391a1ed82.png",
+    "location": "Online"
+  },
+  {
+    "id": "rb-9acbda4ac896",
+    "name": "radiomediavillage",
+    "stream": "https://443-1.autopo.st/183/stream",
+    "logo": "./logos/generated/rb-9acbda4ac896.png",
+    "location": "Online"
   }
 ];
-export const backups = {};
+export const backups = {
+  "986-malayalam-radio": [
+    "https://stream.qfmradio.qa/986fm"
+  ],
+  "aural-melodics": [
+    "https://stream-159.zeno.fm/7fmywrmrga0uv"
+  ],
+  "fm-city-100-1": [
+    "https://stream-151.zeno.fm/4yfsm0d8n98uv?zs=vPZ4f9KeRxm234lLg5HvXw"
+  ]
+};
