@@ -1,8 +1,8 @@
 # Malayalam Radio
 
-A lightweight directory of Malayalam radio broadcasters across Kerala, the Gulf and Canada. Search stations, filter by region, and save favorites in your browser. Station links open the broadcasters' own websites; playback availability depends on the broadcaster.
+A lightweight directory of Malayalam radio broadcasters across Kerala, the Gulf and Canada. Search stations, filter by region, and save favorites in your browser. Stations with compatible player pages can be opened in the app. Other stations link to the broadcaster.
 
-The previous version depended on aging hard-coded streams, insecure HTTP, and third-party proxy URLs. This version uses official station website links instead of proxying or rehosting audio. No service keys, dependencies, or accounts are needed.
+Select **Listen here** for stations with an official provider-controlled player. Each player is loaded only after a listener chooses a station; closing it removes the embed. For stations without a supported player, the original broadcaster link remains. No streams are extracted, proxied, or hosted by this project. Playback, broadcasts, ads, availability and regional restrictions are controlled by the source.
 
 ## Development
 
