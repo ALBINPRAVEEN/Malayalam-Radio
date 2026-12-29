@@ -35,7 +35,6 @@
       <div class="filters" aria-label="Filter stations">
         <button type="button" data-filter="all" aria-pressed="true">All stations</button>
         <button type="button" data-filter="kerala" aria-pressed="false">Kerala</button>
-        <button type="button" data-filter="gulf" aria-pressed="false">Gulf</button>
         <button type="button" data-filter="canada" aria-pressed="false">Canada</button>
         <button type="button" data-filter="world" aria-pressed="false">Worldwide</button>
         <button type="button" data-filter="favorites" aria-pressed="false">♡ Favorites</button>
@@ -44,6 +43,8 @@
       <div class="catalog-tools">
         <button class="utility" id="discover" type="button">↝ Discover a station</button>
         
+        <label>Signal <select id="format"><option value="all">All stations</option><option value="fm">FM radio</option><option value="online">Other online radio</option></select></label>
+        <label>Programming <select id="program"><option value="all">All genres</option><option>Public radio</option><option>Entertainment</option><option>News &amp; talk</option><option>Community radio</option><option value="spiritual">Spiritual &amp; devotional</option></select></label>
         <label>Sort <select id="sort"><option value="featured">Recommended</option><option value="name">Name A–Z</option></select></label>
       </div>
       <div class="station-grid" id="station-grid"></div>

@@ -13,12 +13,12 @@ test("search is case insensitive and trims input",()=>{
 });
 test("geographic filters work",()=>{
   assert(filterStations(stations,"","kerala",[]).every(s=>s.region==="kerala"));
-  assert.equal(filterStations(stations,"","gulf",[]).length,1);
+  assert.equal(filterStations(stations,"","gulf",[]).length,0);
   assert.equal(filterStations(stations,"","canada",[]).length,1);
 });
 test("favorites and search compose",()=>{
-  assert.deepEqual(filterStations(stations,"","favorites",["livefm"]).map(s=>s.id),["livefm"]);
-  assert.equal(filterStations(stations,"digital","favorites",["livefm"]).length,0);
+  assert.deepEqual(filterStations(stations,"","favorites",["kaathoram"]).map(s=>s.id),["kaathoram"]);
+  assert.equal(filterStations(stations,"digital","favorites",["kaathoram"]).length,0);
 });
 
 
@@ -39,3 +39,5 @@ test("source validation rejects mixed content, credentials and script URLs", () 
 });
 
 test("recent stations and alphabetic sorting",()=>{const ids=[stations[1].id,stations[0].id];assert.deepEqual(filterStations(stations,"","recent",[],ids).map(x=>x.id),ids);const sorted=filterStations(stations,"","all",[],[],"all","name").map(x=>x.name);assert.deepEqual(sorted,[...sorted].sort((a,b)=>a.localeCompare(b)));});
+
+test("FM and spiritual filters",()=>{assert.ok(filterStations(stations,"","all",[],[],"all","featured","fm").every(s=>s.format==="fm"));assert.ok(filterStations(stations,"","all",[],[],"all","featured","all","spiritual").length>=7);});

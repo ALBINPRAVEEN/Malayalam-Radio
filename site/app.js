@@ -13,6 +13,8 @@ let recent = [];
 const recentKey = storageKey + "-recent";
 const language = document.querySelector("#language");
 const sort = document.querySelector("#sort");
+const format = document.querySelector("#format");
+const program = document.querySelector("#program");
 try {
   const stored = JSON.parse(localStorage.getItem(recentKey) || "[]");
   if (Array.isArray(stored)) recent = stored.filter(id => stations.some(s => s.id === id)).slice(0, 20);
@@ -80,7 +82,7 @@ function addPlay(node, station, link) {
   if (station.url) node.append(link);
 }
 function visibleStations() {
-  return filterStations(stations, search.value, activeFilter, favorites, recent, language?.value || "all", sort.value);
+  return filterStations(stations, search.value, activeFilter, favorites, recent, language?.value || "all", sort.value,format.value,program.value);
 }
 function render(focusId) {
   const filtered = visibleStations();
@@ -97,6 +99,8 @@ function render(focusId) {
 search.addEventListener("input", () => render());
 language?.addEventListener("change", () => render());
 sort.addEventListener("change", () => render());
+format.addEventListener("change",()=>render());
+program.addEventListener("change",()=>render());
 document.querySelector("#discover").addEventListener("click", () => {
   const options = visibleStations().filter(station => station.id !== radio.activeId);
   const choices = options.length ? options : visibleStations();
