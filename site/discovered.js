@@ -172,3 +172,47 @@ export const backups = {
     "https://stream-158.zeno.fm/4yfsm0d8n98uv?zs=gkh46OMDR-6sribg1nE_Ow"
   ]
 };
+export const availability = {
+  "kochi": {
+    "hidden": true,
+    "blocked": [
+      "https://d3caeelfr0kslf.cloudfront.net/radiokochi.m3u8"
+    ]
+  },
+  "digital": {
+    "hidden": true,
+    "blocked": [
+      "https://radio.digitalmalayali.in/listen/stream/radio.mp3"
+    ]
+  },
+  "news": {
+    "hidden": true,
+    "blocked": [
+      "https://a1.asurahosting.com/listen/news_radio_malayalam/radio.mp3"
+    ]
+  },
+  "malayalam": {
+    "hidden": true,
+    "blocked": [
+      "https://radiomalayalamfm.com/radio/8000/radio.mp3"
+    ]
+  },
+  "kaathoram": {
+    "hidden": true,
+    "blocked": [
+      "https://c30.radioboss.fm/stream/560"
+    ]
+  },
+  "aaha-radio": {
+    "hidden": true,
+    "blocked": [
+      "https://s2.radio.co/s3801784f1/listen"
+    ]
+  },
+  "ananthapuri-fm": {
+    "hidden": true,
+    "blocked": [
+      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio229/playlist.m3u8"
+    ]
+  }
+};
