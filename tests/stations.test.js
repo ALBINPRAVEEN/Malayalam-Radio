@@ -18,3 +18,19 @@ test("favorites and search compose",()=>{
   assert.deepEqual(filterStations(stations,"","favorites",["suno"]).map(s=>s.id),["suno"]);
   assert.equal(filterStations(stations,"mango","favorites",["suno"]).length,0);
 });
+
+test("embedded players use known HTTPS providers or the original broadcaster URL",()=>{
+  const playable=stations.filter(s=>s.player);
+  assert(playable.length>0);
+  for(const station of playable){
+    const url=new URL(station.player.url);
+    assert.equal(url.protocol,"https:");
+    if(station.player.provider==="tunein"){
+      assert.equal(url.hostname,"tunein.com");
+      assert.match(url.pathname,/^\/embed\/player\/s[0-9]+\/$/);
+    }else{
+      assert.equal(station.player.provider,"broadcaster");
+      assert.equal(station.player.url,station.url);
+    }
+  }
+});
