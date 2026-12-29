@@ -37,7 +37,14 @@
         <button type="button" data-filter="kerala" aria-pressed="false">Kerala</button>
         <button type="button" data-filter="gulf" aria-pressed="false">Gulf</button>
         <button type="button" data-filter="canada" aria-pressed="false">Canada</button>
+        <button type="button" data-filter="world" aria-pressed="false">Worldwide</button>
         <button type="button" data-filter="favorites" aria-pressed="false">♡ Favorites</button>
+        <button type="button" data-filter="recent" aria-pressed="false">Recently played</button>
+      </div>
+      <div class="catalog-tools">
+        <button class="utility" id="discover" type="button">↝ Discover a station</button>
+        
+        <label>Sort <select id="sort"><option value="featured">Recommended</option><option value="name">Name A–Z</option></select></label>
       </div>
       <div class="station-grid" id="station-grid"></div>
       <noscript><p>Enable JavaScript for search and favorites. Visit <a href="https://www.radiomango.fm/home.html">Radio Mango</a> or <a href="https://suno.qa/">Radio Suno</a> directly.</p></noscript>
@@ -45,9 +52,9 @@
   </main>
   <section id="radio-player" class="live-player" hidden aria-label="Live radio player">
     <div class="live-inner">
-      <div class="live-station"><span class="live-indicator" aria-hidden="true">◉</span><div><h2 id="player-title"></h2><p id="player-status" role="status" aria-live="polite"></p></div></div>
+      <div class="live-station"><img id="player-art" class="player-art" alt="" width="54" height="54" src="./logos/default.webp"><div><h2 id="player-title"></h2><p id="player-status" role="status" aria-live="polite"></p></div></div>
       <div id="player-audio" class="live-audio"></div>
-      <div class="live-actions"><button type="button" id="retry-player">Retry</button><button type="button" id="close-player">Stop</button><a id="player-fallback" target="_blank" rel="noopener noreferrer">Station info ↗</a></div>
+      <div class="live-actions"><label class="sleep-control" title="Stop playback after a set time"><span>Sleep timer</span><select id="sleep-timer" aria-label="Sleep timer"><option value="0">Off</option><option value="15">15 min</option><option value="30">30 min</option><option value="60">60 min</option></select></label><button type="button" id="retry-player">Retry</button><button type="button" id="close-player">Stop</button><a id="player-fallback" target="_blank" rel="noopener noreferrer">Station info ↗</a></div>
     </div>
   </section>
   <footer>Built by <a href="https://albinpraveen.com/">Albin Praveen</a><span>Playback and availability are managed by the broadcasters.</span><a href="https://github.com/ALBINPRAVEEN/Malayalam-Radio">Source code ↗</a></footer>
