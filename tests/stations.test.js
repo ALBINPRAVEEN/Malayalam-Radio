@@ -6,31 +6,32 @@ test("station identifiers are unique; all URLs are HTTPS",()=>{
   for(const station of stations) assert.equal(new URL(station.url).protocol,"https:");
 });
 test("search is case insensitive and trims input",()=>{
-  assert.equal(filterStations(stations,"  MANGO  ","all",[])[0].id,"mango");
+  assert.equal(filterStations(stations,"  DIGITAL  ","all",[])[0].id,"digital");
   assert.equal(filterStations(stations,"", "all",[]).length,stations.length);
 });
 test("geographic filters work",()=>{
   assert(filterStations(stations,"","kerala",[]).every(s=>s.region==="kerala"));
-  assert.equal(filterStations(stations,"","gulf",[]).length,2);
+  assert.equal(filterStations(stations,"","gulf",[]).length,1);
   assert.equal(filterStations(stations,"","canada",[]).length,1);
 });
 test("favorites and search compose",()=>{
-  assert.deepEqual(filterStations(stations,"","favorites",["suno"]).map(s=>s.id),["suno"]);
-  assert.equal(filterStations(stations,"mango","favorites",["suno"]).length,0);
+  assert.deepEqual(filterStations(stations,"","favorites",["livefm"]).map(s=>s.id),["livefm"]);
+  assert.equal(filterStations(stations,"digital","favorites",["livefm"]).length,0);
 });
 
-test("embedded players use known HTTPS providers or the original broadcaster URL",()=>{
-  const playable=stations.filter(s=>s.player);
-  assert(playable.length>0);
-  for(const station of playable){
-    const url=new URL(station.player.url);
-    assert.equal(url.protocol,"https:");
-    if(station.player.provider==="tunein"){
-      assert.equal(url.hostname,"tunein.com");
-      assert.match(url.pathname,/^\/embed\/player\/s[0-9]+\/$/);
-    }else{
-      assert.equal(station.player.provider,"broadcaster");
-      assert.equal(station.player.url,station.url);
-    }
+
+import { secureStream, isHls } from "../site/radio-player.js";
+test("all selected stations have a secure direct source, not an iframe or public CORS bypass", () => {
+  for (const station of stations) {
+    assert.ok(secureStream(station.stream), station.name);
+    assert.equal(station.player, undefined);
+    assert.ok(!station.stream.includes("cors.bitwize.com.lb"));
+    assert.ok(!station.stream.includes("radio.garden/api"));
   }
+});
+test("source validation rejects mixed content, credentials and script URLs", () => {
+  for (const invalid of ["http://example.com/live","javascript:alert(1)", "https://user:pass@example.org/live","https://example.org/#test","not a URL"]) assert.equal(secureStream(invalid), "");
+  assert.equal(secureStream("https://example.org/live"), "https://example.org/live");
+  assert.equal(isHls("https://example.org/live.m3u8?token=abc"), true);
+  assert.equal(isHls("https://example.org/live.mp3"), false);
 });
