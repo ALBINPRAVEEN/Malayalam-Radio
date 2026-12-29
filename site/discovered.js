@@ -1,4 +1,4 @@
-// Written by scripts/discover-stations.mjs. Review before merging.
+// Written by scripts/discover-stations.mjs. Automatically maintained from directory metadata.
 export const discovered = [
   {
     "id": "rb-aca177ee5b84",
@@ -136,6 +136,28 @@ export const discovered = [
     "stream": "https://443-1.autopo.st/183/stream",
     "logo": "./logos/generated/rb-9acbda4ac896.png",
     "location": "Online"
+  },
+  {
+    "id": "rb-13b6963eee63",
+    "name": "retro ma",
+    "stream": "https://stream-154.zeno.fm/b6augfmdanzuv",
+    "logo": "./logos/generated/rb-13b6963eee63.png",
+    "url": "https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2FBxkMItZOmiWWa9tFj8eqFCi1tPj-uOEejXm7LIt1jSk%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUNnMG9qdzJBZ01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSURndmRIMTlBZ01vZ0VFZW1WdWJ3L2ltYWdlLz91cGRhdGVkPTE2NjE0NTU2OTEwMDA.webp&w=1920&q=100",
+    "location": "Online"
+  },
+  {
+    "id": "rb-99bca3725df5",
+    "name": "reviveradiomalayalam",
+    "stream": "https://gains.reviveradio.net/proxy/revivemalayalam?mp=/stream",
+    "logo": "./logos/generated/rb-99bca3725df5.png",
+    "location": "Online"
+  },
+  {
+    "id": "rb-46c3409158c4",
+    "name": "Southern Spice FM",
+    "stream": "https://stream.zeno.fm/g8cx7tggb3quv.aac",
+    "logo": "./logos/generated/rb-46c3409158c4.png",
+    "location": "Online"
   }
 ];
 export const backups = {
@@ -146,6 +168,7 @@ export const backups = {
     "https://stream-159.zeno.fm/7fmywrmrga0uv"
   ],
   "fm-city-100-1": [
-    "https://stream-151.zeno.fm/4yfsm0d8n98uv?zs=vPZ4f9KeRxm234lLg5HvXw"
+    "https://stream-151.zeno.fm/4yfsm0d8n98uv?zs=vPZ4f9KeRxm234lLg5HvXw",
+    "https://stream-158.zeno.fm/4yfsm0d8n98uv?zs=gkh46OMDR-6sribg1nE_Ow"
   ]
 };
