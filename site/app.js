@@ -1,13 +1,12 @@
 import { stations, filterStations } from "./stations.js";
+import { createRadioPlayer } from "./radio-player.js";
+const radio = createRadioPlayer({loadHls: () => import("./vendor/hls.mjs").then(module => module.default), onChange: active => { for (const button of document.querySelectorAll("[data-play]")) button.setAttribute("aria-pressed", String(button.dataset.play === active)); }});
 
 const storageKey = "malayalam-radio-favorites-v1";
 const search = document.querySelector("#search");
 const grid = document.querySelector("#station-grid");
 const count = document.querySelector("#count");
 const filters = [...document.querySelectorAll("[data-filter]")];
-const player = document.querySelector("#radio-player");
-const frameBox = document.querySelector("#player-frame");
-let playerTrigger = null;
 let activeFilter = "all";
 let favorites = [];
 try {
@@ -26,28 +25,6 @@ function toggleFavorite(id) {
   try { localStorage.setItem(storageKey, JSON.stringify(favorites)); } catch { /* Remain usable in private browsers. */ }
   render(id);
 }
-function listen(station, trigger) {
-  if (!station.player) return;
-  playerTrigger = trigger;
-  document.querySelector("#player-title").textContent = station.name;
-  document.querySelector("#player-provider").textContent = station.player.provider === "tunein" ? "TuneIn embedded player" : "Official broadcaster listening page";
-  document.querySelector("#player-fallback").href = station.url;
-  const frame = el("iframe", station.player.provider === "tunein" ? "radio-frame tunein-frame" : "radio-frame broadcaster-frame");
-  frame.title = station.name + " radio player";
-  frame.src = station.player.url;
-  frame.allow = "autoplay; encrypted-media; fullscreen";
-  frame.referrerPolicy = "strict-origin-when-cross-origin";
-  frameBox.replaceChildren(frame);
-  if (!player.open) player.showModal();
-}
-function closePlayer() {
-  frameBox.replaceChildren();
-  if (player.open) player.close();
-  playerTrigger?.focus();
-  playerTrigger = null;
-}
-document.querySelector("#close-player").addEventListener("click", closePlayer);
-player.addEventListener("cancel", event => { event.preventDefault(); closePlayer(); });
 
 function card(station) {
   const node = el("article", "station-card");
@@ -69,19 +46,21 @@ function card(station) {
   link.href = station.url;
   link.target = "_blank";
   link.rel = "noopener noreferrer";
-  link.setAttribute("aria-label", `Open ${station.name} on its broadcaster website`);
+  link.setAttribute("aria-label", `Open ${station.name} station information`);
   node.append(top, name, location, meta);
-  if (station.player) {
-    const play = el("button", "station-play", "▶ Listen here");
-    play.type = "button";
-    play.setAttribute("aria-label", `Listen to ${station.name} in this app`);
-    play.addEventListener("click", () => listen(station, play));
-    node.append(play);
-    link.classList.add("station-external");
-    link.textContent = "Broadcaster website ↗";
-  }
-  node.append(link);
+  addPlay(node, station, link);
   return node;
+}
+function addPlay(node, station, link) {
+  const play = el("button", "station-play", "▶ Play live");
+  play.type = "button";
+  play.dataset.play = station.id;
+  play.setAttribute("aria-label", "Play " + station.name);
+  play.setAttribute("aria-pressed", String(radio.activeId === station.id));
+  play.addEventListener("click", () => radio.play(station, play));
+  link.classList.add("station-external");
+  link.textContent = "Station info ↗";
+  node.append(play, link);
 }
 function render(focusId) {
   const filtered = filterStations(stations, search.value, activeFilter, favorites);

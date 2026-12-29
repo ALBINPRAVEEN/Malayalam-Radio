@@ -1,1 +1,1 @@
-{"name":"malayalam-radio","private":true,"type":"module","scripts":{"test":"node --test"}}
+{"name":"malayalam-radio","private":true,"type":"module","scripts":{"test":"node --test","build":"npm test && node scripts/build.mjs"},"dependencies":{"hls.js":"1.7.5"}}

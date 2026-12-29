@@ -20,7 +20,7 @@
         <p class="eyebrow">RADIO · COMMUNITY · CULTURE</p>
         <h1 lang="ml">നാടിന്റെ ശബ്ദം</h1>
         <h2>Stay connected to home.</h2>
-        <p>Discover Malayalam broadcasters from Kerala and around the world. Listen here when an official player is available, or open the broadcaster website.</p>
+        <p>Discover Malayalam broadcasters from Kerala and around the world. Listen live directly in your browser and save your favorite stations.</p>
         <a class="hero-cta" href="#stations">Explore stations <span aria-hidden="true">↓</span></a>
       </div>
       <div class="hero-art" aria-hidden="true">
@@ -43,12 +43,13 @@
       <noscript><p>Enable JavaScript for search and favorites. Visit <a href="https://www.radiomango.fm/home.html">Radio Mango</a> or <a href="https://suno.qa/">Radio Suno</a> directly.</p></noscript>
     </section>
   </main>
-  <dialog id="radio-player" class="radio-player" aria-labelledby="player-title">
-    <div class="radio-player-header"><div><p class="eyebrow">STATION PLAYER</p><h2 id="player-title"></h2><p id="player-provider"></p></div><button type="button" id="close-player" class="close-player" aria-label="Close station player">×</button></div>
-    <div id="player-frame"></div>
-    <p class="player-help">Press play inside the station player. Broadcast hours, region and provider restrictions apply.</p>
-    <a id="player-fallback" target="_blank" rel="noopener noreferrer">Open official broadcaster if playback is unavailable ↗</a>
-  </dialog>
+  <section id="radio-player" class="live-player" hidden aria-label="Live radio player">
+    <div class="live-inner">
+      <div class="live-station"><span class="live-indicator" aria-hidden="true">◉</span><div><h2 id="player-title"></h2><p id="player-status" role="status" aria-live="polite"></p></div></div>
+      <div id="player-audio" class="live-audio"></div>
+      <div class="live-actions"><button type="button" id="retry-player">Retry</button><button type="button" id="close-player">Stop</button><a id="player-fallback" target="_blank" rel="noopener noreferrer">Station info ↗</a></div>
+    </div>
+  </section>
   <footer>Built by <a href="https://albinpraveen.com/">Albin Praveen</a><span>Playback and availability are managed by the broadcasters.</span><a href="https://github.com/ALBINPRAVEEN/Malayalam-Radio">Source code ↗</a></footer>
 </body>
 </html>

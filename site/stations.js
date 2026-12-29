@@ -1,12 +1,100 @@
 export const stations = [
-  { id: "mango", name: "Radio Mango", frequency: "91.9 FM", location: "Kerala, India", region: "kerala", type: "Entertainment", initials: "M", color: "mango", url: "https://www.radiomango.fm/home.html" },
-  { id: "mediavillage", name: "Radio Media Village", frequency: "90.8 FM", location: "Changanassery, Kerala", region: "kerala", type: "Community radio", initials: "MV", color: "teal", player: { url: "https://tunein.com/embed/player/s277799/?background=dark", provider: "tunein" }, url: "https://linktr.ee/radiomediavillage90.8" },
-  { id: "macfast", name: "Radio MACFAST", frequency: "90.4 FM", location: "Tiruvalla, Kerala", region: "kerala", type: "Community radio", initials: "MF", color: "blue", player: { url: "https://radiomacfast.org/listenlive", provider: "broadcaster" }, url: "https://radiomacfast.org/listenlive" },
-  { id: "ahalia", name: "Ahalia FM", frequency: "90.4 FM", location: "Palakkad, Kerala", region: "kerala", type: "Community radio", initials: "A", color: "rose", player: { url: "https://tunein.com/embed/player/s342789/?background=dark", provider: "tunein" }, url: "https://ahaliafm.com/" },
-  { id: "kochi", name: "Radio Kochi", frequency: "90 FM", location: "Kochi, Kerala", region: "kerala", type: "Community radio", initials: "K", color: "teal", url: "https://teresas.ac.in/radio-kochi-90-fm/" },
-  { id: "suno", name: "Radio Suno", frequency: "91.7 FM", location: "Doha, Qatar", region: "gulf", type: "Entertainment", initials: "S", color: "mango", player: { url: "https://tunein.com/embed/player/s300828/?background=dark", provider: "tunein" }, url: "https://suno.qa/" },
-  { id: "hit", name: "HIT 96.7", frequency: "96.7 FM", location: "Dubai, UAE", region: "gulf", type: "Entertainment", initials: "H", color: "blue", url: "https://www.hit967.ae/?listen=live" },
-  { id: "mcr", name: "Malayalam Community Radio", frequency: "Online", location: "London, Ontario", region: "canada", type: "Community radio", initials: "MC", color: "rose", url: "https://mcradio.ca/" }
+  {
+    "id": "kochi",
+    "name": "Radio Kochi",
+    "frequency": "90 FM",
+    "location": "Kochi, Kerala",
+    "region": "kerala",
+    "type": "Community radio",
+    "initials": "K",
+    "color": "teal",
+    "url": "https://www.radiokochi.com/",
+    "stream": "https://d3caeelfr0kslf.cloudfront.net/radiokochi.m3u8"
+  },
+  {
+    "id": "digital",
+    "name": "Radio Digital Malayali",
+    "frequency": "Online",
+    "location": "Kerala, India",
+    "region": "kerala",
+    "type": "Entertainment",
+    "initials": "DM",
+    "color": "mango",
+    "url": "https://radio.digitalmalayali.in/",
+    "stream": "https://radio.digitalmalayali.in/listen/stream/radio.mp3"
+  },
+  {
+    "id": "news",
+    "name": "News Radio Malayalam",
+    "frequency": "Online",
+    "location": "Kerala, India",
+    "region": "kerala",
+    "type": "News & talk",
+    "initials": "N",
+    "color": "blue",
+    "url": "https://newsradio.live/ml/",
+    "stream": "https://a1.asurahosting.com/listen/news_radio_malayalam/radio.mp3"
+  },
+  {
+    "id": "malayalam",
+    "name": "Radio Malayalam",
+    "frequency": "Online",
+    "location": "Malayalam Mission, Kerala",
+    "region": "kerala",
+    "type": "Culture & language",
+    "initials": "M",
+    "color": "rose",
+    "url": "https://www.radiomalayalam.in/",
+    "stream": "https://radiomalayalamfm.com/radio/8000/radio.mp3"
+  },
+  {
+    "id": "malabar",
+    "name": "Radio Malabar",
+    "frequency": "Online",
+    "location": "Kerala, India",
+    "region": "kerala",
+    "type": "Entertainment",
+    "initials": "RM",
+    "color": "mango",
+    "url": "https://www.radiomalabar.in/",
+    "stream": "https://d98pmgd7by0qx.cloudfront.net/radiomalabar.m3u8"
+  },
+  {
+    "id": "akashvani",
+    "name": "Akashvani Kozhikode Real FM",
+    "frequency": "Online",
+    "location": "Kozhikode, Kerala",
+    "region": "kerala",
+    "type": "Public radio",
+    "initials": "AK",
+    "color": "teal",
+    "url": "https://akashvani.gov.in/radio/live.php",
+    "stream": "https://radio.wavespb.com/live/b69c296065db7627/b69c296065db7627.m3u8"
+  },
+  {
+    "id": "livefm",
+    "name": "Live FM",
+    "frequency": "Online",
+    "location": "Bahrain",
+    "region": "gulf",
+    "type": "Entertainment",
+    "initials": "L",
+    "color": "blue",
+    "url": "https://www.livefm.bh/",
+    "stream": "https://stream.aiir.com/dbv0rxpwp6ytv"
+  },
+  {
+    "id": "kaathoram",
+    "name": "Kaathoram Live",
+    "frequency": "Online",
+    "location": "Canada",
+    "region": "canada",
+    "type": "Infotainment",
+    "initials": "KL",
+    "color": "rose",
+    "url": "https://kaathoramlive.com/",
+    "stream": "https://c30.radioboss.fm/stream/560"
+  }
 ];
 
 export function filterStations(items, query, filter, favorites) {

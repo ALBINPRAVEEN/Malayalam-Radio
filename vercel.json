@@ -1,1 +1,5 @@
-{"framework":null,"buildCommand":"npm test","outputDirectory":"site"}
+{
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "site"
+}
