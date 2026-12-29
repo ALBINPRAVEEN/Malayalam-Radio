@@ -1,5 +1,8 @@
 name: Stream check
 on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/streams.yml]
   schedule:
     - cron: "53 * * * *"
   workflow_dispatch:
