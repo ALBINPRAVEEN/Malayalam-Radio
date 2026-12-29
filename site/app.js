@@ -1,3 +1,4 @@
+import { districtOf, districts } from "./library.js";
 import { stations, filterStations } from "./stations.js";
 import { createRadioPlayer } from "./radio-player.js";
 
@@ -98,8 +99,14 @@ function addPlay(node, station, link) {
   if (station.url) actions.append(link);
   node.append(actions);
 }
+const district = document.createElement("select");
+for (const name of ["", ...districts]) district.add(new Option(name || "All districts", name));
+const districtLabel = document.createElement("label");
+districtLabel.append("District ", district);
+document.querySelector(".catalog-tools").append(districtLabel);
+district.addEventListener("change", () => render());
 function visibleStations() {
-  return filterStations(stations, search.value, activeFilter, favorites, recent, language?.value || "all", sort.value,format.value,program.value);
+  return filterStations(stations, search.value, activeFilter, favorites, recent, language?.value || "all", sort.value,format.value,program.value).filter(s => !district.value || districtOf(s) === district.value);
 }
 function render(focusId) {
   const filtered = visibleStations();
@@ -113,7 +120,7 @@ function render(focusId) {
   }
   updateLibrary();
   updatePlayer(radio.activeId);
-  $("clear-filters").hidden = !(search.value || activeFilter !== "all" || sort.value !== "featured" || $("format")?.value === "fm" || $("format")?.value === "online" || ($("program") && $("program").value !== "all"));
+  $("clear-filters").hidden = !(search.value || activeFilter !== "all" || sort.value !== "featured" || $("format")?.value === "fm" || $("format")?.value === "online" || ($("program") && $("program").value !== "all") || district.value);
   $("clear-history").hidden = activeFilter !== "recent" || !recent.length;
   if (focusId) grid.querySelector(`[data-station="${focusId}"]`)?.focus();
 }
@@ -163,6 +170,7 @@ function resetFilters() {
   sort.value = "featured";
   if ($("format")) $("format").value = "all";
   if ($("program")) $("program").value = "all";
+  district.value = "";
   selectFilter("all");
 }
 function selectView(view) {
@@ -234,4 +242,4 @@ try { if (localStorage.getItem(storageKey + "-view") === "list") savedView = "li
 selectView(savedView);
 render();
 document.addEventListener("radio-play", event => { const station = getStation(event.detail); if (station) radio.play(station); });
-import("./features.js").then(() => import("./extras.js"));
+import("./features.js").then(() => import("./extras.js")).then(() => import("./more.js"));
