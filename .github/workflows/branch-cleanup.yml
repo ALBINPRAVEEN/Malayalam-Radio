@@ -1,0 +1,41 @@
+name: One-time approved branch cleanup
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/branch-cleanup.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  cleanup:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Remove previously approved non-main branches
+        shell: bash
+        run: |
+          set -euo pipefail
+          while read -r expected branch; do
+            [[ "$branch" != main && -n "$branch" ]] || exit 1
+            ref="refs/heads/$branch"
+            actual=$(git ls-remote --heads origin "$ref" | cut -f1)
+            if [[ -z "$actual" ]]; then
+              echo "Already removed: $branch"
+            elif [[ "$actual" != "$expected" ]]; then
+              echo "::warning::Skipped $branch because its head changed after approval"
+            else
+              git push --force-with-lease="$ref:$expected" origin ":$ref"
+              echo "Removed: $branch"
+            fi
+          done <<'BRANCHES'
+            873ea12105d73547e627521bd1b618fcdf9804ec auto/stations
+            1713580babed2d6eb9531ca06bcb18facf10367e imgbot
+            24b1d8add180df5a92d414118be17466c90d065e radio-features
+            7807b7cddf4f65b06304faeb2ec5a3e47c48bef2 radio-personalized
+            7a416e36e82c1334bd062f42973e59cab979ff74 radio-phase2
+            f0a4a697f6944e3c56a89a859b0a9bceac9d9994 radio-phase3
+            00aa08761e5c659ce1c7386cec0e49554572841a radio-ui
+            da5abcef81d8c8f9b333ad18169e42720c5f233a station-artwork
+          BRANCHES
