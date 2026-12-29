@@ -9,8 +9,9 @@ export const stations = [
     "color": "teal",
     "url": "https://www.radiokochi.com/",
     "stream": "https://d3caeelfr0kslf.cloudfront.net/radiokochi.m3u8",
-    "logo": "./logos/default.webp",
-    "format": "fm"
+    "logo": "./logos/kochi.svg",
+    "format": "fm",
+    "nameMl": "റേഡിയോ കൊച്ചി"
   },
   {
     "id": "digital",
@@ -23,7 +24,8 @@ export const stations = [
     "url": "https://radio.digitalmalayali.in/",
     "stream": "https://radio.digitalmalayali.in/listen/stream/radio.mp3",
     "logo": "./logos/digital.webp",
-    "format": "online"
+    "format": "online",
+    "nameMl": "റേഡിയോ ഡിജിറ്റൽ മലയാളി"
   },
   {
     "id": "news",
@@ -36,7 +38,8 @@ export const stations = [
     "url": "https://newsradio.live/ml/",
     "stream": "https://a1.asurahosting.com/listen/news_radio_malayalam/radio.mp3",
     "logo": "./logos/news.webp",
-    "format": "online"
+    "format": "online",
+    "nameMl": "ന്യൂസ് റേഡിയോ മലയാളം"
   },
   {
     "id": "malayalam",
@@ -49,7 +52,8 @@ export const stations = [
     "url": "https://www.radiomalayalam.in/",
     "stream": "https://radiomalayalamfm.com/radio/8000/radio.mp3",
     "logo": "./logos/malayalam.webp",
-    "format": "online"
+    "format": "online",
+    "nameMl": "റേഡിയോ മലയാളം"
   },
   {
     "id": "malabar",
@@ -61,8 +65,9 @@ export const stations = [
     "color": "mango",
     "url": "https://www.radiomalabar.in/",
     "stream": "https://d98pmgd7by0qx.cloudfront.net/radiomalabar.m3u8",
-    "logo": "./logos/default.webp",
-    "format": "online"
+    "logo": "./logos/malabar.svg",
+    "format": "online",
+    "nameMl": "റേഡിയോ മലബാർ"
   },
   {
     "id": "akashvani",
@@ -75,7 +80,8 @@ export const stations = [
     "url": "https://akashvani.gov.in/radio/live.php",
     "stream": "https://radio.wavespb.com/live/b69c296065db7627/b69c296065db7627.m3u8",
     "logo": "./logos/akashvani.webp",
-    "format": "fm"
+    "format": "fm",
+    "nameMl": "ആകാശവാണി കോഴിക്കോട് റിയൽ എഫ്.എം"
   },
   {
     "id": "kaathoram",
@@ -88,7 +94,8 @@ export const stations = [
     "url": "https://kaathoramlive.com/",
     "stream": "https://c30.radioboss.fm/stream/560",
     "logo": "./logos/kaathoram.webp",
-    "format": "online"
+    "format": "online",
+    "nameMl": "കാതോരം ലൈവ്"
   },
   {
     "id": "aaha-radio",
@@ -100,7 +107,8 @@ export const stations = [
     "region": "world",
     "frequency": "Online",
     "logo": "./logos/aaha-radio.webp",
-    "format": "online"
+    "format": "online",
+    "nameMl": "ആഹാ റേഡിയോ"
   },
   {
     "id": "ananthapuri-fm",
@@ -111,8 +119,9 @@ export const stations = [
     "color": "blue",
     "region": "kerala",
     "frequency": "101.9 FM",
-    "logo": "./logos/default.webp",
-    "format": "fm"
+    "logo": "./logos/ananthapuri-fm.svg",
+    "format": "fm",
+    "nameMl": "അനന്തപുരി എഫ്.എം"
   },
   {
     "id": "air-malayalam",
@@ -124,8 +133,9 @@ export const stations = [
     "region": "kerala",
     "frequency": "Online",
     "url": "https://akashvani.gov.in/radio/live.php",
-    "logo": "./logos/default.webp",
-    "format": "online"
+    "logo": "./logos/air-malayalam.svg",
+    "format": "online",
+    "nameMl": "എ.ഐ.ആർ മലയാളം"
   },
   {
     "id": "986-malayalam-radio",
@@ -136,8 +146,9 @@ export const stations = [
     "color": "rose",
     "region": "world",
     "frequency": "Online",
-    "logo": "./logos/default.webp",
-    "format": "online"
+    "logo": "./logos/986-malayalam-radio.svg",
+    "format": "online",
+    "nameMl": "986 മലയാളം റേഡിയോ"
   },
   {
     "id": "london-malayalam-radio",
@@ -149,8 +160,9 @@ export const stations = [
     "region": "world",
     "frequency": "Online",
     "url": "https://www.lmrradio.co.uk/",
-    "logo": "./logos/default.webp",
-    "format": "online"
+    "logo": "./logos/london-malayalam-radio.svg",
+    "format": "online",
+    "nameMl": "ലണ്ടൻ മലയാളം റേഡിയോ"
   },
   {
     "id": "kancheeravam-radio",
@@ -163,7 +175,8 @@ export const stations = [
     "frequency": "Online",
     "url": "https://liveradios.in/kancheeravam-radio.html",
     "logo": "./logos/kancheeravam-radio.webp",
-    "format": "online"
+    "format": "online",
+    "nameMl": "കാഞ്ചീരവം റേഡിയോ"
   },
   {
     "id": "shahimsha-radio",
@@ -175,8 +188,9 @@ export const stations = [
     "region": "world",
     "frequency": "Online",
     "url": "https://shahimsha.com/",
-    "logo": "./logos/default.webp",
-    "format": "online"
+    "logo": "./logos/shahimsha-radio.svg",
+    "format": "online",
+    "nameMl": "ഷാഹിൻഷാ റേഡിയോ"
   },
   {
     "id": "akashvani-thrissur",
@@ -189,7 +203,8 @@ export const stations = [
     "frequency": "101.1 FM",
     "url": "https://akashvani.gov.in/radio/live.php",
     "logo": "./logos/akashvani-thrissur.webp",
-    "format": "fm"
+    "format": "fm",
+    "nameMl": "ആകാശവാണി തൃശ്ശൂർ"
   },
   {
     "id": "vividh-bharati-malayalam",
@@ -202,7 +217,8 @@ export const stations = [
     "frequency": "Online",
     "url": "https://akashvani.gov.in/radio/live.php",
     "logo": "./logos/vividh-bharati-malayalam.webp",
-    "format": "online"
+    "format": "online",
+    "nameMl": "വിവിധ് ഭാരതി മലയാളം"
   },
   {
     "id": "radio-palakkad",
@@ -213,8 +229,9 @@ export const stations = [
     "color": "blue",
     "region": "kerala",
     "frequency": "Online",
-    "logo": "./logos/default.webp",
-    "format": "online"
+    "logo": "./logos/radio-palakkad.svg",
+    "format": "online",
+    "nameMl": "റേഡിയോ പാലക്കാട്"
   },
   {
     "id": "radio-voxa",
@@ -225,8 +242,9 @@ export const stations = [
     "color": "teal",
     "region": "world",
     "frequency": "Online",
-    "logo": "./logos/default.webp",
-    "format": "online"
+    "logo": "./logos/radio-voxa.svg",
+    "format": "online",
+    "nameMl": "റേഡിയോ വോക്സ"
   },
   {
     "id": "vismaya-kerala",
@@ -239,7 +257,8 @@ export const stations = [
     "frequency": "Online",
     "url": "https://vismayaradio.blogspot.com/",
     "logo": "./logos/vismaya-kerala.webp",
-    "format": "online"
+    "format": "online",
+    "nameMl": "വിസ്മയ കേരളം"
   },
   {
     "id": "radio-keral",
@@ -250,8 +269,9 @@ export const stations = [
     "color": "mango",
     "region": "world",
     "frequency": "Online",
-    "logo": "./logos/default.webp",
-    "format": "online"
+    "logo": "./logos/radio-keral.svg",
+    "format": "online",
+    "nameMl": "റേഡിയോ കേരൾ"
   },
   {
     "id": "swaranjali",
@@ -264,7 +284,8 @@ export const stations = [
     "frequency": "Online",
     "url": "https://zeno.fm/radio/swaranjali/",
     "logo": "./logos/swaranjali.webp",
-    "format": "online"
+    "format": "online",
+    "nameMl": "സ്വരാഞ്ജലി"
   },
   {
     "id": "pranayam-radio",
@@ -275,8 +296,9 @@ export const stations = [
     "color": "teal",
     "region": "world",
     "frequency": "Online",
-    "logo": "./logos/default.webp",
-    "format": "online"
+    "logo": "./logos/pranayam-radio.svg",
+    "format": "online",
+    "nameMl": "പ്രണയം റേഡിയോ"
   },
   {
     "id": "peace-radio",
@@ -288,7 +310,8 @@ export const stations = [
     "region": "kerala",
     "frequency": "Online",
     "logo": "./logos/peace-radio.webp",
-    "format": "online"
+    "format": "online",
+    "nameMl": "പീസ് റേഡിയോ"
   },
   {
     "id": "akashvani-manjeri",
@@ -301,7 +324,8 @@ export const stations = [
     "frequency": "102.7 FM",
     "url": "https://akashvani.gov.in/radio/live.php",
     "logo": "./logos/akashvani-manjeri.webp",
-    "format": "fm"
+    "format": "fm",
+    "nameMl": "ആകാശവാണി മഞ്ചേരി"
   },
   {
     "id": "quran-in-malayalam",
@@ -314,7 +338,8 @@ export const stations = [
     "frequency": "Online",
     "url": "https://quran-uni.com/radio/%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d9%85%d8%a7%d9%84%d8%a7%d9%8a%d8%a7%d9%84%d9%85/",
     "logo": "./logos/quran-in-malayalam.webp",
-    "format": "online"
+    "format": "online",
+    "nameMl": "ഖുർആൻ മലയാളം"
   },
   {
     "id": "akashvani-calicut",
@@ -327,7 +352,8 @@ export const stations = [
     "frequency": "Online",
     "url": "https://akashvani.gov.in/radio/live.php",
     "logo": "./logos/akashvani-calicut.webp",
-    "format": "online"
+    "format": "online",
+    "nameMl": "ആകാശവാണി കാലിക്കറ്റ്"
   },
   {
     "id": "aural-melodics",
@@ -340,7 +366,8 @@ export const stations = [
     "frequency": "Online",
     "url": "https://zeno.fm/radio/auralmelodics/",
     "logo": "./logos/aural-melodics.webp",
-    "format": "online"
+    "format": "online",
+    "nameMl": "ഓറൽ മെലഡിക്സ്"
   },
   {
     "id": "radio-mythri",
@@ -351,8 +378,9 @@ export const stations = [
     "color": "mango",
     "region": "world",
     "frequency": "Online",
-    "logo": "./logos/default.webp",
-    "format": "online"
+    "logo": "./logos/radio-mythri.svg",
+    "format": "online",
+    "nameMl": "റേഡിയോ മൈത്രി"
   },
   {
     "id": "radio-tirur",
@@ -365,7 +393,8 @@ export const stations = [
     "frequency": "Online",
     "url": "https://liveradios.in/radio-tirur.html",
     "logo": "./logos/radio-tirur.webp",
-    "format": "online"
+    "format": "online",
+    "nameMl": "റേഡിയോ തിരൂർ"
   },
   {
     "id": "snehatheeram-madeena",
@@ -378,7 +407,8 @@ export const stations = [
     "frequency": "Online",
     "url": "https://zeno.fm/radio/snehatheeeam-madeena/",
     "logo": "./logos/snehatheeram-madeena.webp",
-    "format": "online"
+    "format": "online",
+    "nameMl": "സ്നേഹതീരം മദീന"
   },
   {
     "id": "radio-onattukara",
@@ -389,8 +419,9 @@ export const stations = [
     "color": "rose",
     "region": "kerala",
     "frequency": "Online",
-    "logo": "./logos/default.webp",
-    "format": "online"
+    "logo": "./logos/radio-onattukara.svg",
+    "format": "online",
+    "nameMl": "റേഡിയോ ഓണാട്ടുകര"
   },
   {
     "id": "aural-oldies",
@@ -403,7 +434,8 @@ export const stations = [
     "frequency": "Online",
     "url": "https://zeno.fm/radio/aural-oldies/",
     "logo": "./logos/aural-oldies.webp",
-    "format": "online"
+    "format": "online",
+    "nameMl": "ഓറൽ ഓൾഡീസ്"
   },
   {
     "id": "fm-city-100-1",
@@ -416,7 +448,8 @@ export const stations = [
     "frequency": "100.1 FM",
     "url": "https://liveradios.in/fm-city-100-1.html",
     "logo": "./logos/fm-city-100-1.webp",
-    "format": "fm"
+    "format": "fm",
+    "nameMl": "എഫ്.എം സിറ്റി 100.1"
   },
   {
     "id": "akashvani-devikulam",
@@ -428,8 +461,9 @@ export const stations = [
     "color": "teal",
     "url": "https://akashvani.gov.in/radio/live.php",
     "stream": "https://radio.wavespb.com/live/e97acc829da9bf2a/e97acc829da9bf2a.m3u8",
-    "logo": "./logos/default.webp",
-    "format": "fm"
+    "logo": "./logos/akashvani-devikulam.svg",
+    "format": "fm",
+    "nameMl": "ആകാശവാണി ദേവികുളം"
   },
   {
     "id": "akashvani-kannur",
@@ -441,8 +475,9 @@ export const stations = [
     "color": "teal",
     "url": "https://akashvani.gov.in/radio/live.php",
     "stream": "https://radio.wavespb.com/live/b82c91a395fc4a7d/b82c91a395fc4a7d.m3u8",
-    "logo": "./logos/default.webp",
-    "format": "fm"
+    "logo": "./logos/akashvani-kannur.svg",
+    "format": "fm",
+    "nameMl": "ആകാശവാണി കണ്ണൂർ"
   },
   {
     "id": "fm-rainbow-kochi",
@@ -454,8 +489,9 @@ export const stations = [
     "color": "teal",
     "url": "https://akashvani.gov.in/radio/live.php",
     "stream": "https://radio.wavespb.com/live/7df6f2a8c3c4d33b/7df6f2a8c3c4d33b.m3u8",
-    "logo": "./logos/default.webp",
-    "format": "fm"
+    "logo": "./logos/fm-rainbow-kochi.svg",
+    "format": "fm",
+    "nameMl": "എഫ്.എം റെയിൻബോ കൊച്ചി"
   },
   {
     "id": "akashvani-kochi",
@@ -467,8 +503,9 @@ export const stations = [
     "color": "teal",
     "url": "https://akashvani.gov.in/radio/live.php",
     "stream": "https://radio.wavespb.com/live/70400e7510e87cdf/70400e7510e87cdf.m3u8",
-    "logo": "./logos/default.webp",
-    "format": "fm"
+    "logo": "./logos/akashvani-kochi.svg",
+    "format": "fm",
+    "nameMl": "ആകാശവാണി കൊച്ചി"
   },
   {
     "id": "ephphatha",
@@ -481,7 +518,8 @@ export const stations = [
     "logo": "./logos/christ-ephphatha.webp",
     "frequency": "Online",
     "region": "kerala",
-    "format": "online"
+    "format": "online",
+    "nameMl": "എഫാത്ത റേഡിയോ"
   },
   {
     "id": "mcn",
@@ -494,7 +532,8 @@ export const stations = [
     "logo": "./logos/christ-mcn.webp",
     "frequency": "Online",
     "region": "world",
-    "format": "online"
+    "format": "online",
+    "nameMl": "മലയാളം ക്രിസ്ത്യൻ നെറ്റ്‌വർക്ക്"
   },
   {
     "id": "psalms",
@@ -504,10 +543,11 @@ export const stations = [
     "color": "teal",
     "url": "https://www.psalmsradio.com/",
     "stream": "https://s2.citrus3.com:8046/stream",
-    "logo": "./logos/default.webp",
+    "logo": "./logos/psalms.svg",
     "frequency": "Online",
     "region": "world",
-    "format": "online"
+    "format": "online",
+    "nameMl": "സങ്കീർത്തനം റേഡിയോ"
   },
   {
     "id": "angelos",
@@ -520,7 +560,8 @@ export const stations = [
     "logo": "./logos/christ-angelos.webp",
     "frequency": "Online",
     "region": "world",
-    "format": "online"
+    "format": "online",
+    "nameMl": "റേഡിയോ ആഞ്ചലോസ്"
   },
   {
     "id": "dvn",
@@ -530,10 +571,11 @@ export const stations = [
     "color": "rose",
     "url": "https://www.dvnradio.com/",
     "stream": "https://ice31.securenetsystems.net/DVN",
-    "logo": "./logos/default.webp",
+    "logo": "./logos/dvn.svg",
     "frequency": "Online",
     "region": "world",
-    "format": "online"
+    "format": "online",
+    "nameMl": "ഡി.വി.എൻ റേഡിയോ"
   },
   {
     "id": "world",
@@ -546,7 +588,8 @@ export const stations = [
     "logo": "./logos/christ-world.webp",
     "frequency": "Online",
     "region": "world",
-    "format": "online"
+    "format": "online",
+    "nameMl": "വേൾഡ് ടു വേൾഡ് റേഡിയോ"
   },
   {
     "id": "mary-matha-radio",
@@ -555,10 +598,11 @@ export const stations = [
     "type": "Christian prayer",
     "stream": "https://stream.zeno.fm/g5ay9q4dgrruv",
     "color": "mango",
-    "logo": "./logos/default.webp",
+    "logo": "./logos/mary-matha-radio.svg",
     "frequency": "Online",
     "region": "kerala",
-    "format": "online"
+    "format": "online",
+    "nameMl": "മേരി മാതാ റേഡിയോ"
   }
 ];
 
@@ -566,7 +610,7 @@ export function filterStations(items, query, filter, favorites, recent = [], lan
   const term = query.trim().toLowerCase();
   const result = items.filter(station => {
     const matches = filter === "all" || (filter === "favorites" ? favorites.includes(station.id) : filter === "recent" ? recent.includes(station.id) : station.region === filter);
-    return matches && (format === "all" || station.format === format) && (program === "all" || (program === "spiritual" ? /Christian|Spiritual|Devotional/i.test(station.type) : station.type === program)) && (language === "all" || station.language === language) && [station.name, station.frequency, station.location, station.type].join(" ").toLowerCase().includes(term);
+    return matches && (format === "all" || station.format === format) && (program === "all" || (program === "spiritual" ? /Christian|Spiritual|Devotional/i.test(station.type) : station.type === program)) && (language === "all" || station.language === language) && [station.name, station.nameMl, station.frequency, station.location, station.type].join(" ").toLowerCase().includes(term);
   });
   if (sort === "name") result.sort((a,b) => a.name.localeCompare(b.name));
   else if (sort === "saved") result.sort((a,b) => Number(favorites.includes(b.id)) - Number(favorites.includes(a.id)));
