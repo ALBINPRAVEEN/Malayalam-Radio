@@ -203,6 +203,9 @@ export const availability = {
       "https://d3caeelfr0kslf.cloudfront.net/radiokochi.m3u8"
     ]
   },
+  "malabar": {
+    "failures": 1
+  },
   "malayalam": {
     "hidden": true,
     "blocked": [
