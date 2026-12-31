@@ -158,6 +158,83 @@ export const discovered = [
     "stream": "https://stream.zeno.fm/g8cx7tggb3quv.aac",
     "logo": "./logos/generated/rb-46c3409158c4.png",
     "location": "Online"
+  },
+  {
+    "id": "rb-b953aac3e504",
+    "name": "Aural Radio",
+    "stream": "https://live.auralradiokerala.in/auralradio/aac_320",
+    "logo": "./logos/generated/rb-b953aac3e504.png",
+    "url": "https://www.auralradiokerala.in/",
+    "location": "Online"
+  },
+  {
+    "id": "rb-15eb19f7e5d3",
+    "name": "BAFA Radio",
+    "stream": "https://gains.reviveradio.net/proxy/bafaradio/stream",
+    "logo": "./logos/generated/rb-15eb19f7e5d3.png",
+    "url": "https://bafaradio.com/",
+    "location": "Online"
+  },
+  {
+    "id": "rb-5d264bb984b9",
+    "name": "June FM",
+    "stream": "https://onair.junefm.in/live",
+    "logo": "./logos/generated/rb-5d264bb984b9.png",
+    "url": "https://junefm.in/",
+    "location": "Online"
+  },
+  {
+    "id": "rb-60f3b036a846",
+    "name": "Kissan Radio",
+    "stream": "https://radiosavre.com:8000/radio.mp3",
+    "logo": "./logos/generated/rb-60f3b036a846.png",
+    "location": "Online"
+  },
+  {
+    "id": "rb-a941c54f689d",
+    "name": "Malayalam Christian Radio",
+    "stream": "https://centova71.instainternet.com/proxy/malayamradio?mp=/stream",
+    "logo": "./logos/generated/rb-a941c54f689d.png",
+    "location": "Online"
+  },
+  {
+    "id": "rb-9b8eeb156941",
+    "name": "Melowave Radio",
+    "stream": "https://usa3.fastcast4u.com/proxy/melowaveradio/stream",
+    "logo": "./logos/generated/rb-9b8eeb156941.png",
+    "url": "https://melowaveradio.blogspot.com/",
+    "location": "Online"
+  },
+  {
+    "id": "rb-2a7fec84c2c3",
+    "name": "MuthNabi Radio",
+    "stream": "https://cast4.my-control-panel.com/proxy/muthnabi/stream",
+    "logo": "./logos/generated/rb-2a7fec84c2c3.png",
+    "location": "Online"
+  },
+  {
+    "id": "rb-a3cc2f22180a",
+    "name": "Radio Manna",
+    "stream": "https://gains.reviveradio.net/proxy/radiomanna/;",
+    "logo": "./logos/generated/rb-a3cc2f22180a.png",
+    "url": "https://radiomannalive.wordpress.com/",
+    "location": "Online"
+  },
+  {
+    "id": "rb-7f339d78918d",
+    "name": "Radio Suno 91.7",
+    "stream": "https://osrnstream.olivesuno.com/suno917.mp3",
+    "logo": "./logos/generated/rb-7f339d78918d.png",
+    "url": "https://suno.qa/",
+    "location": "Online"
+  },
+  {
+    "id": "rb-8de6757f9a4e",
+    "name": "Sargakshetra FM 89.6",
+    "stream": "https://icecast.octosignals.com/sargakshetrafm",
+    "logo": "./logos/generated/rb-8de6757f9a4e.png",
+    "url": "https://sargakshetrafm.com/",
+    "location": "Online"
   }
 ];
 export const backups = {
@@ -214,5 +291,8 @@ export const availability = {
     "blocked": [
       "https://a1.asurahosting.com/listen/news_radio_malayalam/radio.mp3"
     ]
+  },
+  "rb-5d264bb984b9": {
+    "failures": 1
   }
 };
