@@ -235,6 +235,20 @@ export const discovered = [
     "logo": "./logos/generated/rb-8de6757f9a4e.png",
     "url": "https://sargakshetrafm.com/",
     "location": "Online"
+  },
+  {
+    "id": "rb-48d717762728",
+    "name": "Shalom Global Radio",
+    "stream": "https://gains.reviveradio.net/proxy/shalomglobalradio?mp=/stream",
+    "logo": "./logos/generated/rb-48d717762728.png",
+    "location": "Online"
+  },
+  {
+    "id": "rb-bbb708324dd7",
+    "name": "Zone Radio Malayalam",
+    "stream": "https://lovecareradio.radioca.st/stream",
+    "logo": "./logos/generated/rb-bbb708324dd7.png",
+    "location": "Online"
   }
 ];
 export const backups = {
@@ -291,8 +305,5 @@ export const availability = {
     "blocked": [
       "https://a1.asurahosting.com/listen/news_radio_malayalam/radio.mp3"
     ]
-  },
-  "rb-5d264bb984b9": {
-    "failures": 1
   }
 };
