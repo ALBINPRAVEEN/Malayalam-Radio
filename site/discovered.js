@@ -305,8 +305,5 @@ export const availability = {
     "blocked": [
       "https://a1.asurahosting.com/listen/news_radio_malayalam/radio.mp3"
     ]
-  },
-  "rb-5d264bb984b9": {
-    "failures": 1
   }
 };
